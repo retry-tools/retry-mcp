@@ -1,0 +1,38 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "tools.retry/retry",
+  "title": "Retry",
+  "description": "Failover for AI agents: a failed tool or model call is rerouted to a backup, with a receipt.",
+  "websiteUrl": "https://retry.tools",
+  "repository": {
+    "url": "https://github.com/retry-tools/retry-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@retry-tools/mcp",
+      "version": "0.1.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "ANTHROPIC_API_KEY",
+          "description": "Optional: lets ask use your own Claude models before offering a paid backup",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "RETRY_CONFIG",
+          "description": "Optional: path to a retry.json, for rerouting your own tools",
+          "isRequired": false,
+          "format": "filepath"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "@retry-tools/mcp",
+  "version": "0.1.0",
+  "mcpName": "tools.retry/retry",
+  "description": "Failover for AI agents: put Retry in front of your MCP tools and it reroutes failed calls to another tool or model.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "retry-mcp": "src/index.mjs"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "keywords": [
+    "mcp",
+    "ai-agents",
+    "failover",
+    "retry",
+    "reliability",
+    "fallback",
+    "x402"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20.18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "author": "Retry <dev@retry.tools>",
+  "homepage": "https://retry.tools",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/retry-tools/retry-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/retry-tools/retry-mcp/issues"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.25.0",
+    "@modelcontextprotocol/sdk": "1.32.1"
+  }
+}
