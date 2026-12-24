@@ -4,7 +4,7 @@ Failover for AI agents. Retry sits in front of the MCP servers your agent alread
 why and takes another route, to a backup tool or a backup model. It never repeats a call that might act twice.
 
 ```json
-{ "mcpServers": { "retry": { "command": "npx", "args": ["-y", "@retry-tools/mcp"] } } }
+{ "mcpServers": { "retry": { "command": "npx", "args": ["-y", "@retry-tools/retry-mcp"] } } }
 ```
 
 That's all it needs. Node 20.18 or later. No account, and Retry never asks for a wallet or a private key.

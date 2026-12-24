@@ -1,7 +1,7 @@
 {
-  "name": "@retry-tools/mcp",
+  "name": "@retry-tools/retry-mcp",
   "version": "0.1.0",
-  "mcpName": "tools.retry/retry",
+  "mcpName": "tools.retry/retry-mcp",
   "description": "Failover for AI agents: put Retry in front of your MCP tools and it reroutes failed calls to another tool or model.",
   "license": "MIT",
   "type": "module",
